@@ -2490,12 +2490,52 @@
   text-align: right;
 }
 
-.footer-copyright p {
+.footer-bottom-content .footer-legal {
+  order: 1;
+}
+
+.footer-bottom-content .footer-brmja {
+  order: 2;
+}
+
+/* Brmja Tech Footer */
+.footer-brmja {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  text-align: center;
+}
+
+.brmja-link {
+  display: inline-block;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.brmja-link:hover {
+  transform: scale(1.05);
+  text-decoration: none;
+}
+
+.brmja-logo {
+  max-width: 120px;
+  height: auto;
+  display: block;
+  filter: brightness(0.9);
+  transition: all 0.3s ease;
+}
+
+.brmja-link:hover .brmja-logo {
+  filter: brightness(1.1);
+  transform: scale(1.05);
+}
+
+.brmja-copyright {
   margin: 0;
   color: rgba(255, 255, 255, 0.7);
-  font-size: 0.9rem;
-  direction: rtl;
-  text-align: right;
+  font-size: 0.85rem;
+  font-weight: 400;
 }
 
 .footer-legal {
@@ -2544,6 +2584,15 @@
   .footer-bottom-content {
     flex-direction: column;
     text-align: center;
+    gap: 25px;
+  }
+  
+  .footer-bottom-content .footer-legal {
+    order: 2;
+  }
+  
+  .footer-bottom-content .footer-brmja {
+    order: 1;
   }
 }
 
@@ -2622,9 +2671,16 @@
     font-size: 0.9rem;
   }
   
-  .footer-copyright p,
   .footer-legal a {
     font-size: 0.85rem;
+  }
+  
+  .brmja-logo {
+    max-width: 100px;
+  }
+  
+  .brmja-copyright {
+    font-size: 0.8rem;
   }
   
   .social-link {
